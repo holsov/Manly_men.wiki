@@ -4,4 +4,4 @@ Valisime projektiks sellise teema, sest andrew Tate tundus nagu huvitav inimene,
 
 Stiili valimine toimus nii, et kõik tegid mingi algse lehe idee valmis ja siis me otsustasime mis kõige paremini sobiks. Lõpuks otsustasime teha segu 90ndate kungfu filmide ja https://www.hu2.io/ stiilist. 
 
-*[Tagasi Avalehele](https://github.com/holsov/Manly_men/wiki/Home)
+* [Tagasi Avalehele](https://github.com/holsov/Manly_men/wiki/Home)
